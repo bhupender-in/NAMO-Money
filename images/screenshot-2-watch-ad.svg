@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500">
+  <rect width="100%" height="100%" fill="#fffbea" />
+  <text x="60" y="70" font-size="28" font-family="Arial, Helvetica, sans-serif" fill="#0b63ce">ऐड देखें (Watch Ad)</text>
+
+  <rect x="60" y="110" width="780" height="260" rx="12" fill="#fff" stroke="#e2e8f0" />
+  <!-- Video placeholder -->
+  <rect x="90" y="150" width="620" height="180" rx="8" fill="#e6f0ff" />
+  <polygon points="320,220 380,260 320,300" fill="#0b63ce" />
+  <text x="460" y="200" font-size="18" fill="#1a202c">विज्ञापन: नया ऑफर!</text>
+  <text x="460" y="230" font-size="14" fill="#4a5568">पूरा देखें और 2 अंक पाएं</text>
+
+  <rect x="720" y="360" width="120" height="36" rx="8" fill="#ffc72c" />
+  <text x="740" y="386" font-size="14" fill="#1a202c">Next Ad</text>
+
+  <text x="60" y="440" font-size="13" fill="#718096">Tip: Full-screen video देखने पर अंक मिलते हैं</text>
+</svg>
